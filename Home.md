@@ -32,11 +32,11 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 
 侧边栏显示的效果如下：
 
-![主题侧边栏文章归档截图](https://www.misterma.com/img/%E4%B8%BB%E9%A2%98%E4%BE%A7%E8%BE%B9%E6%A0%8F%E6%96%87%E7%AB%A0%E5%BD%92%E6%A1%A3%E6%88%AA%E5%9B%BE.jpeg)
+![MWordStar主题侧边栏文章归档截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E4%BE%A7%E8%BE%B9%E6%A0%8F%E6%96%87%E7%AB%A0%E5%BD%92%E6%A1%A3%E6%88%AA%E5%9B%BE.jpeg)
 
 独立页面文章归档效果如下：
 
-![主题文章归档页截图](https://www.misterma.com/img/%E4%B8%BB%E9%A2%98%E6%96%87%E7%AB%A0%E5%BD%92%E6%A1%A3%E9%A1%B5%E6%88%AA%E5%9B%BE.jpeg)
+![MWordStar主题独立页文章归档截图.jpeg](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E7%8B%AC%E7%AB%8B%E9%A1%B5%E6%96%87%E7%AB%A0%E5%BD%92%E6%A1%A3%E6%88%AA%E5%9B%BE.jpeg)
 
 如需开启 独立页文章归档 可以创建一个独立页面，把 `自定义模板` 设置为 `文章归档` ，然后 `发布页面`。
 
@@ -71,7 +71,7 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 
 `全站友情链接`的效果如下：
 
-![主题侧边栏友链截图](https://www.misterma.com/img/%E4%B8%BB%E9%A2%98%E4%BE%A7%E8%BE%B9%E6%A0%8F%E5%8F%8B%E9%93%BE%E6%88%AA%E5%9B%BE.jpeg)
+![MWordStar主题全站友链截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E5%85%A8%E7%AB%99%E5%8F%8B%E9%93%BE%E6%88%AA%E5%9B%BE.jpeg)
 
 ### 设置首页友情链接
 
@@ -106,11 +106,15 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 
 下面是内页友情链接的效果：
 
-![内页友情链接截图](https://www.misterma.com/img/%E4%B8%BB%E9%A2%98%E7%8B%AC%E7%AB%8B%E9%A1%B5%E5%8F%8B%E9%93%BE%E6%88%AA%E5%9B%BE.jpeg)
+![MWordStar主题内页友链截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E5%86%85%E9%A1%B5%E5%8F%8B%E9%93%BE%E6%88%AA%E5%9B%BE.jpeg)
+
+## 巨幕
+
+`巨幕` 就是导航条下方的站点标题和站点副标题，您可以选择 开启 或 关闭。您还可以自己设置巨幕的背景图片，如果背景图片为空会使用默认图片。
 
 ## 显示社交信息
 
-`社交信息` 会显示在侧边栏的最上方，默认是关闭的。如需开启 `显示社交信息` 可以在 `设置外观` 中 选中 `显示社交信息`，然后在 `社交信息` 的输入框中输入 `JSON` 格式的数据。
+`社交信息` 会显示在巨幕站点副标题的下方，默认是关闭的。如需开启 `显示社交信息` 可以在外观设置中的 `社交信息` 输入框输入 `JSON` 格式的信息。
 
 社交信息 `JSON` 如下：
 
@@ -146,9 +150,11 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 | Linkedin  | linkedin  |
 | Steam     | steam     |
 
-侧边栏社交信息效果如下：
+社交信息效果如下：
 
-![侧边栏社交信息的截图](https://www.misterma.com/img/%E4%B8%BB%E9%A2%98%E7%A4%BE%E4%BA%A4%E4%BF%A1%E6%81%AF%E6%98%BE%E7%A4%BA.jpeg)
+![MWordStar主题社交信息截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E7%A4%BE%E4%BA%A4%E4%BF%A1%E6%81%AF%E6%88%AA%E5%9B%BE.jpeg)
+
+注意！只有在开启 `巨幕` 显示的情况下才能显示社交信息。
 
 ## 自定义 CSS
 
@@ -176,11 +182,11 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 
 下面是文章版权声明的截图：
 
-![文章版权声明的截图](https://www.misterma.com/img/%E4%B8%BB%E9%A2%98%E6%96%87%E7%AB%A0%E7%89%88%E6%9D%83%E5%A3%B0%E6%98%8E%E7%9A%84%E6%88%AA%E5%9B%BE.jpeg)
+![MWordStar主题文章版权信息截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E6%96%87%E7%AB%A0%E7%89%88%E6%9D%83%E4%BF%A1%E6%81%AF%E6%88%AA%E5%9B%BE.jpeg)
 
 ## 代码高亮
 
-代码高亮的样式使用的是 VS2015 的暗色主题，和 Visual Studio Code 的默认主题差不多。
+代码高亮的样式使用的是 VS2015 的暗色主题，和 Visual Studio Code 的默认主题差不多。目前支持 30 多种语言的代码高亮。
 
 下面是支持代码高亮的语言：
 
