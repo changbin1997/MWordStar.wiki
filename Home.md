@@ -2,6 +2,8 @@ MWordStar 是一个基于 Bootstrap4 开发的响应式双栏 Typecho 博客主�
 
 之前的使用说明都是放在 `README.md`中，在 Github 的仓库首页就能看到使用说明。但是随着功能的增加，使用说明也越来越长，对于只想看主题介绍的人来说也不方便阅读。所以这里就把主题介绍和使用说明分开。
 
+主题介绍：[https://www.misterma.com/archives/812/](https://www.misterma.com/archives/812/)
+
 Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github.com/changbin1997/MWordStar)
 
 主题演示地址：[https://www.misterma.com](https://www.misterma.com)
