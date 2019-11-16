@@ -10,6 +10,8 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 
 主题下载地址：[https://github.com/changbin1997/MWordStar/releases](https://github.com/changbin1997/MWordStar/releases)
 
+Releases 中打包的主题可能不是最新版本，如果您需要下载最新版本的主题可以直接克隆项目。
+
 ## 安装
 
 在 Github 的 [Releases](https://github.com/changbin1997/MWordStar/releases) 下载的主题是一个 `zip` 格式的压缩包，把压缩包上传到您的 `Typecho` 目录下的 `usr/themes/` 目录，上传完成后解压。
@@ -45,6 +47,26 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 侧边栏文章归档 和 独立页文章归档 可以同时开启。
 
 目前 独立页文章归档 和 侧边栏的 `最新文章` 会有一些冲突，所以进入 `文章归档` 的时候侧边栏的 `最新文章` 就不会显示。
+
+## 导航栏
+
+### 导航栏配色
+
+目前导航栏配色包含 `亮色` 和 `暗色` 两种配色。您可以在主题外观设置中选择。
+
+### 导航栏毛玻璃效果
+
+导航栏毛玻璃效果可以在主题外观设置中开启。开启后会根据您选择的导航栏配色显示亮色或暗色的毛玻璃效果。
+
+注意！目前 Firefox 和 IE 不支持毛玻璃效果，其它 WebKit 和 Chromium 内核的浏览器都可以使用毛玻璃效果。
+
+对于不支持毛玻璃效果的浏览器，开启导航栏毛玻璃效果后，导航栏会显示为半透明。
+
+### 导航栏分类下拉菜单
+
+导航栏分类下拉菜单可以在主题外观设置中开启。导航栏分类下拉菜单和侧边栏的分类列表可以同时使用。
+
+导航栏的分类下拉菜单可支持键盘操作。
 
 ## 友情链接
 
@@ -182,6 +204,24 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 
 如果需要显示文章头图的话，在编辑文章的时候在下方的 `文章头图` 字段中输入图片的 url 。图片尺寸比例建议使用 8 比 3 的图片。
 
+## 评论者头像
+
+评论者头像使用的是圆形头像，如果您需要使用方形头像可以在主题外观设置中的 `自定义CSS` 中加入如下代码：
+
+```css
+.avatar{
+    border-radius: 0px !important;
+}
+```
+
+如果您需要使用圆角方形的头像可以加入如下代码：
+
+```css
+.avatar{
+    border-radius: 4px !important;
+}
+```
+
 ## 文章版权声明
 
 文章版权声明会显示在文章的底部，在文章的编辑页面可以选择 `显示` 或 `不显示`，默认为 `显示`。
@@ -189,6 +229,16 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 下面是文章版权声明的截图：
 
 ![MWordStar主题文章版权信息截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E6%96%87%E7%AB%A0%E7%89%88%E6%9D%83%E4%BF%A1%E6%81%AF%E6%88%AA%E5%9B%BE.jpeg)
+
+## Emoji 表情
+
+主题评论区包含一个 Emoji 表情面板，您可以在后台启用或禁用。Emoji 表情面板包含 1466 个表情，这些表情都是按照分类动态加载的，您不用担心性能问题。
+
+Emoji 表情面板也进行了无障碍适配，可支持键盘访问和屏幕阅读器朗读。
+
+下面是 Emoji 表情面板的截图：
+
+![emoji面板截图](https://www.misterma.com/img/emoji%E9%9D%A2%E6%9D%BF.jpeg)
 
 ## 代码高亮
 
@@ -237,6 +287,12 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 - YAML
 
 如需更改代码高亮的样式可以上 [https://github.com/highlightjs/highlight.js/tree/master/src/styles](https://github.com/highlightjs/highlight.js/tree/master/src/styles) 下载 `css` 样式，下载完成后复制到主题的 `css` 文件夹，重命名为 `vs2015.css` 替换原来的文件。
+
+如果您需要自己定制代码高亮的语言可以参考 [highlight.js 一个在网页上实现代码高亮的JS库](https://www.misterma.com/archives/548/) 这篇文章，下载后直接替换 js 目录中的 `highlight.pack.js` 。
+
+## 主题更新
+
+更新主题可以直接下载或克隆最新版本的主题来替换老版本的主题，这样可以保证主题外观设置中的设置信息不会丢失，不过一些选项的默认设置可能不会生效，需要手动设置。
 
 ## 其它
 
