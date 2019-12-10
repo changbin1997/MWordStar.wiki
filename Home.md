@@ -12,6 +12,8 @@ Github 项目首页：[https://github.com/changbin1997/MWordStar](https://github
 
 Releases 中打包的主题可能不是最新版本，如果您需要下载最新版本的主题可以直接克隆项目。
 
+如果您对下面的使用说明有什么疑问或建议都可以在 [博客评论区](https://www.misterma.com/archives/819/#comments) 留言。
+
 ## 安装
 
 在 Github 的 [Releases](https://github.com/changbin1997/MWordStar/releases) 下载的主题是一个 `zip` 格式的压缩包，把压缩包上传到您的 `Typecho` 目录下的 `usr/themes/` 目录，上传完成后解压。
@@ -42,6 +44,8 @@ Releases 中打包的主题可能不是最新版本，如果您需要下载最�
 
 ![MWordStar主题独立页文章归档截图.jpeg](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E7%8B%AC%E7%AB%8B%E9%A1%B5%E6%96%87%E7%AB%A0%E5%BD%92%E6%A1%A3%E6%88%AA%E5%9B%BE.jpeg)
 
+上面的截图可能不是最新版本的样式，要查看最新版本的样式可以直接访问我的博客。
+
 如需开启 独立页文章归档 可以创建一个独立页面，把 `自定义模板` 设置为 `文章归档` ，然后 `发布页面`。
 
 侧边栏文章归档 和 独立页文章归档 可以同时开启。
@@ -67,6 +71,12 @@ Releases 中打包的主题可能不是最新版本，如果您需要下载最�
 导航栏分类下拉菜单可以在主题外观设置中开启。导航栏分类下拉菜单和侧边栏的分类列表可以同时使用。
 
 导航栏的分类下拉菜单可支持键盘操作。
+
+## 侧边栏
+
+侧边栏的每个区域您都可以选择开启或关闭，还可以单独设置移动设备的侧边栏：
+
+![MWordStar侧边栏设置](https://www.misterma.com/img/MWordStar%E4%BE%A7%E8%BE%B9%E6%A0%8F%E8%AE%BE%E7%BD%AE.jpeg)
 
 ## 友情链接
 
@@ -202,7 +212,13 @@ Releases 中打包的主题可能不是最新版本，如果您需要下载最�
 
 ## 文章头图
 
-如果需要显示文章头图的话，在编辑文章的时候在下方的 `文章头图` 字段中输入图片的 url 。图片尺寸比例建议使用 8 比 3 的图片。
+### 单篇文章的文章头图
+
+默认情况下会使用文章中的第一张图片作为文章头图，如果文章中没有图片就不会显示文章头图。您也可以在文章编辑页手动设置文章头图。文章头图的图片尺寸比例建议使用 8 比 3 的图片。
+
+### 文章头图设置
+
+文章头图可以在首页、侧边栏的最新文章区域、文章页 显示，您可以在主题外观设置中设置哪些区域需要显示。
 
 ## 评论者头像
 
@@ -296,6 +312,6 @@ Emoji 表情面板也进行了无障碍适配，可支持键盘访问和屏幕�
 
 ## 其它
 
-如果您在使用本主题时遇到 Bug 或有任何问题和建议都可以在 [博客评论区](https://www.misterma.com/archives/812/#comments) 留言，也可以在 Github 的 [issues](https://github.com/changbin1997/MWordStar/issues) 反馈。
+如果您在使用本主题时遇到 Bug 或有任何问题和建议都可以在 [博客评论区](https://www.misterma.com/archives/819/#comments) 留言，也可以在 Github 的 [issues](https://github.com/changbin1997/MWordStar/issues) 反馈。
 
 一般情况下在博客留言可以很快得到回复。
