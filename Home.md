@@ -42,7 +42,7 @@ Releases 中打包的主题可能不是最新版本，如果您需要下载最�
 
 独立页面文章归档效果如下：
 
-![MWordStar主题独立页文章归档截图.jpeg](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E7%8B%AC%E7%AB%8B%E9%A1%B5%E6%96%87%E7%AB%A0%E5%BD%92%E6%A1%A3%E6%88%AA%E5%9B%BE.jpeg)
+![MWordStar主题独立页文章归档截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E7%8B%AC%E7%AB%8B%E9%A1%B5%E6%96%87%E7%AB%A0%E5%BD%92%E6%A1%A3%E6%88%AA%E5%9B%BE.png)
 
 上面的截图可能不是最新版本的样式，要查看最新版本的样式可以直接访问我的博客。
 
@@ -140,55 +140,7 @@ Releases 中打包的主题可能不是最新版本，如果您需要下载最�
 
 下面是内页友情链接的效果：
 
-![MWordStar主题内页友链截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E5%86%85%E9%A1%B5%E5%8F%8B%E9%93%BE%E6%88%AA%E5%9B%BE.jpeg)
-
-## 巨幕
-
-`巨幕` 就是导航条下方的站点标题和站点副标题，您可以选择 开启 或 关闭。您还可以自己设置巨幕的背景图片，如果背景图片为空会使用默认图片。
-
-## 显示社交信息
-
-`社交信息` 会显示在巨幕站点副标题的下方，默认是关闭的。如需开启 `显示社交信息` 可以在外观设置中的 `社交信息` 输入框输入 `JSON` 格式的信息。
-
-社交信息 `JSON` 如下：
-
-```json
-[
-    {
-        "name": "facebook",
-        "url": "https://www.facebook.com"
-    },
-    {
-        "name": "twitter",
-        "url": "https://twitter.com"
-    },
-    {
-        "name": "weibo",
-        "url": "https://weibo.com"
-    }
-]
-```
-
-其中 `name` 就是社交网站的名称，`url` 就是社交网站中你的主页的 `url`，社交网站名称需要用 **英文小写**。
-
-下面是支持的社交网站和英文小写名称：
-
-| 网站名称  | 英文小写  |
-| --------- | --------- |
-| Facebook  | facebook  |
-| Twitter   | twitter   |
-| 微博      | weibo     |
-| Instagram | instagram |
-| Github    | github    |
-| Telegram  | telegram  |
-| Linkedin  | linkedin  |
-| Steam     | steam     |
-
-社交信息效果如下：
-
-![MWordStar主题社交信息截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E7%A4%BE%E4%BA%A4%E4%BF%A1%E6%81%AF%E6%88%AA%E5%9B%BE.jpeg)
-
-注意！只有在开启 `巨幕` 显示的情况下才能显示社交信息。
+![MWordStar主题内页友链截图](https://www.misterma.com/img/MWordStar%E4%B8%BB%E9%A2%98%E5%86%85%E9%A1%B5%E5%8F%8B%E9%93%BE%E6%88%AA%E5%9B%BE.png)
 
 ## 自定义 CSS
 
