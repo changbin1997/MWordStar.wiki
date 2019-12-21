@@ -220,41 +220,41 @@ Emoji 表情面板也进行了无障碍适配，可支持键盘访问和屏幕�
 
 下面是支持代码高亮的语言：
 
-- Apache
-- Bash
-- C#
-- C / C++
-- CSS
-- CoffeeScript
-- Dart
-- Dockerfile
-- Go
-- HTML, XML
-- HTTP
-- JSON / JSON with Comments
-- Java
-- JavaScript
-- Kotlin
-- Less
-- Lua
-- Makefile
-- Markdown
-- Matlab
-- Nginx
-- Objective-C
-- PHP
-- Perl
-- Python
-- PowerShell
-- Ruby
-- Rust
-- SCSS
-- SQL (Structured Query Language)
-- Shell Session
-- Swift
-- TOML, also INI
-- TypeScript
-- YAML
+* Apache
+* Bash
+* C#
+* C / C++
+* CSS
+* CoffeeScript
+* Dart
+* Dockerfile
+* Go
+* HTML, XML
+* HTTP
+* JSON / JSON with Comments
+* Java
+* JavaScript
+* Kotlin
+* Less
+* Lua
+* Makefile
+* Markdown
+* Matlab
+* Nginx
+* Objective-C
+* PHP
+* Perl
+* Python
+* PowerShell
+* Ruby
+* Rust
+* SCSS
+* SQL (Structured Query Language)
+* Shell Session
+* Swift
+* TOML, also INI
+* TypeScript
+* YAML
 
 如需更改代码高亮的样式可以上 [https://github.com/highlightjs/highlight.js/tree/master/src/styles](https://github.com/highlightjs/highlight.js/tree/master/src/styles) 下载 `css` 样式，下载完成后复制到主题的 `css` 文件夹，重命名为 `vs2015.css` 替换原来的文件。
 
@@ -268,4 +268,4 @@ Emoji 表情面板也进行了无障碍适配，可支持键盘访问和屏幕�
 
 如果您在使用本主题时遇到 Bug 或有任何问题和建议都可以在 [博客评论区](https://www.misterma.com/archives/819/#comments) 留言，也可以在 Github 的 [issues](https://github.com/changbin1997/MWordStar/issues) 反馈。
 
-# 一般情况下在博客留言可以很快得到回复。
+一般情况下在博客留言可以很快得到回复。
