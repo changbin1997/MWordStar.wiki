@@ -58,14 +58,6 @@ Releases 中打包的主题可能不是最新版本，如果您需要下载最�
 
 目前导航栏配色包含 `亮色` 和 `暗色` 两种配色。您可以在主题外观设置中选择。
 
-### 导航栏毛玻璃效果
-
-导航栏毛玻璃效果可以在主题外观设置中开启。开启后会根据您选择的导航栏配色显示亮色或暗色的毛玻璃效果。
-
-注意！目前 Firefox 和 IE 不支持毛玻璃效果，其它 WebKit 和 Chromium 内核的浏览器都可以使用毛玻璃效果。
-
-对于不支持毛玻璃效果的浏览器，开启导航栏毛玻璃效果后，导航栏会显示为半透明。
-
 ### 导航栏分类下拉菜单
 
 导航栏分类下拉菜单可以在主题外观设置中开启。导航栏分类下拉菜单和侧边栏的分类列表可以同时使用。
@@ -77,6 +69,20 @@ Releases 中打包的主题可能不是最新版本，如果您需要下载最�
 侧边栏的每个区域您都可以选择开启或关闭，还可以单独设置移动设备的侧边栏：
 
 ![MWordStar侧边栏设置](https://www.misterma.com/img/MWordStar%E4%BE%A7%E8%BE%B9%E6%A0%8F%E8%AE%BE%E7%BD%AE.jpeg)
+
+## 博客信息显示
+
+博客信息区块会显示在侧边栏，您可以在侧边栏显示设置中开启或关闭。
+
+如果要显示正确的博客信息您还需要填写 博主头像地址、博主昵称、博主简介、站点创建时间。
+
+如下：
+
+![MWordStar博客信息设置](https://www.misterma.com/img/MWordStar%E5%8D%9A%E5%AE%A2%E4%BF%A1%E6%81%AF%E8%AE%BE%E7%BD%AE.jpeg)
+
+博客信息效果如下：
+
+![MWordStar博客信息效果](https://www.misterma.com/img/MWordStar%E5%8D%9A%E5%AE%A2%E4%BF%A1%E6%81%AF%E6%95%88%E6%9E%9C.jpeg)
 
 ## 友情链接
 
@@ -215,43 +221,39 @@ Emoji 表情面板也进行了无障碍适配，可支持键盘访问和屏幕�
 下面是支持代码高亮的语言：
 
 - Apache
-- AppleScript
 - Bash
 - C#
-- C++
+- C / C++
 - CSS
 - CoffeeScript
-- Diff
-- D
-- Delphi
+- Dart
 - Dockerfile
-- Excel
-- GO
-- HTML/XML
+- Go
+- HTML, XML
 - HTTP
-- Ini/TOML
-- JSON
+- JSON / JSON with Comments
 - Java
 - JavaScript
 - Kotlin
 - Less
+- Lua
 - Makefile
 - Markdown
+- Matlab
 - Nginx
 - Objective-C
 - PHP
-- Python
 - Perl
-- Properties
+- Python
 - PowerShell
-- Rust
 - Ruby
-- SQL
+- Rust
+- SCSS
+- SQL (Structured Query Language)
 - Shell Session
 - Swift
-- SCSS
+- TOML, also INI
 - TypeScript
-- VB.NET
 - YAML
 
 如需更改代码高亮的样式可以上 [https://github.com/highlightjs/highlight.js/tree/master/src/styles](https://github.com/highlightjs/highlight.js/tree/master/src/styles) 下载 `css` 样式，下载完成后复制到主题的 `css` 文件夹，重命名为 `vs2015.css` 替换原来的文件。
@@ -266,4 +268,4 @@ Emoji 表情面板也进行了无障碍适配，可支持键盘访问和屏幕�
 
 如果您在使用本主题时遇到 Bug 或有任何问题和建议都可以在 [博客评论区](https://www.misterma.com/archives/819/#comments) 留言，也可以在 Github 的 [issues](https://github.com/changbin1997/MWordStar/issues) 反馈。
 
-一般情况下在博客留言可以很快得到回复。
+# 一般情况下在博客留言可以很快得到回复。
